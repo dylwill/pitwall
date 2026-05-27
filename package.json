@@ -1,0 +1,13 @@
+{
+  "name": "pitwall",
+  "version": "1.0.0",
+  "description": "Live iRacing strategy overlay",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3"
+  }
+}
